@@ -259,7 +259,7 @@ V.yas = (slug) => {
 };
 
 V["ozel-egitim"] = () => `<div class="wrap" style="max-width:900px;padding-bottom:48px"><div class="crumbs"><a href="#anasayfa">Ana sayfa</a> / Özel eğitim</div>
-  <h1>Özel eğitim katmanı</h1>
+  <h1>Özel eğitim alan çocuklar için</h1>
   <p>Özel eğitimi ayrı bir yaş grubu olarak değil, her kutunun üstüne eklenen bir uyarlama olarak düşünüyoruz. Çocuğun hangi yaş grubundaysa o ayın temasını alır; senin seçtiğin tercihlere göre parçalar uyarlanır.</p>
   <div class="note green">Tanı, RAM raporu, sağlık raporu ya da ilaç bilgisi istemiyoruz. Yalnızca çocuğunun hangi tür materyalle daha rahat çalıştığını seçmen yeterli.</div>
   <div class="needs" style="margin-top:20px">${NEEDS.map((n) => `<div class="card"><h3>${esc(n[1])}</h3><p>${esc(n[2])}</p></div>`).join("")}</div>
